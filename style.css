@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  background: #ee9ca7;
+  cursor: crosshair;
+}
+canvas {
+  display: block;
+}
+
+h1 {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 4em;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+
+  background: linear-gradient(
+    90deg,
+    #ffd700,
+    #ff9800,
+    #ff1744,
+    #ffd700
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow:
+    0 0 10px rgba(255, 215, 0, 0.6),
+    0 0 25px rgba(255, 152, 0, 0.4),
+    0 0 40px rgba(255, 23, 68, 0.3);
+
+  animation: glowShift 6s ease-in-out infinite;
+
+  -webkit-user-select: none;
+  user-select: none;
+  pointer-events: none;
+}
+
+
+@keyframes glowShift {
+  0% {
+    background-position: 0% 50%;
+    text-shadow:
+      0 0 10px rgba(255, 215, 0, 0.6),
+      0 0 25px rgba(255, 152, 0, 0.4);
+  }
+  50% {
+    background-position: 100% 50%;
+    text-shadow:
+      0 0 20px rgba(255, 215, 0, 0.8),
+      0 0 45px rgba(255, 23, 68, 0.6);
+  }
+  100% {
+    background-position: 0% 50%;
+    text-shadow:
+      0 0 10px rgba(255, 215, 0, 0.6),
+      0 0 25px rgba(255, 152, 0, 0.4);
+  }
+}
